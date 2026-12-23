@@ -1,7 +1,5 @@
 # NOTE: grid box parameters below are assumed identical to the AngII run
-# (same receptor, same search space). Please confirm/replace if a
-# different box was used for the AngI docking run.
-
+# (same receptor, same search space). 
 receptor = ace2.pdbqt
 ligand = AngI.pdbqt
 

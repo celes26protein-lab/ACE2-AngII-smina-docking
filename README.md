@@ -25,7 +25,7 @@ docking/
 ├── config_AngI.txt        # SMINA config for the AngI run
 ├── config_AngII.txt       # SMINA config for the AngII run
 ├── SMINA_Docking_code      # SMINA docking code
-├── ACE2.pdbqt              # Receptor, before docking
+├── ace2.pdbqt              # Receptor, before docking
 ├── AngI.pdbqt              # Ligand, before docking
 ├── AngII.pdbqt             # Ligand, before docking
 ├── AngI_out.pdbqt          # Ligand poses, after docking
@@ -34,10 +34,10 @@ docking/
 └── AngII.log               # Raw SMINA console output (AngII run)
 ```
 
-Receptor (`ace2.pdbqt`) and ligand (`AngII.pdbqt`, `AngI.pdbqt`) files are
-derived from the structures in
-[ACE2-AngII-structures](https://github.com/celes26protein-lab/ACE2-AngII-structures)
-and should be added here (converted to `.pdbqt` for docking).
+Receptor (`ace2.pdbqt`) and ligand (`AngI.pdbqt`, `AngII.pdbqt`) files are
+included in `docking/`. The receptor was prepared from `1R42.pdb` in
+[ACE2-AngII-structures](https://github.com/celes26protein-lab/ACE2-AngII-structures),
+retaining the catalytic Zn²⁺ ion.
 
 ## Method
 
